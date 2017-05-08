@@ -6,10 +6,9 @@
 	* [Troubleshooting][LyncConnectorTroubleshooting]
 	* [Common Config Errors][LyncConnectorCommonConfigurationErrors]
 * Flat File Connector
-       * [[Setup and Configuration|Flat-File-Connector-Setup-and-Configuration]]
-       * [[Testing|Flat-File-Connector-Testing]]
-       * [[Troubleshooting|Flat-File-Connector-Troubleshooting]]
-* Office365 Licensing Connector
+       * [Setup and Configuration][Flat-File-Connector-Setup-and-Configuration]
+       * [Testing][Flat-File-Connector-Testing]
+       * [Troubleshooting][Flat-File-Connector-Troubleshooting]
 * SharePoint Site, User and Group Management Connector
 * Home Drive Provisioning
 * Oracle Identity Management Connector
@@ -20,5 +19,8 @@
 [LyncConnectorConfiguration]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Lync-Connector-Configuration
 [LyncConnectorTroubleshooting]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Lync-Connector-Troubleshooting
 [LyncConnectorCommonConfigurationErrors]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Lync-Connector-Common-Config-Errors
+[Flat-File-Connector-Setup-and-Configuration]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Flat-File-Connector-Setup-and-Configuration
+[Flat-File-Connector-Testing]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Flat-File-Connector-Testing
+[Flat-File-Connector-Troubleshooting]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Flat-File-Connector-Troubleshooting
 [FAQ]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/FAQ
 [RelatedProjects]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Related-Projects
