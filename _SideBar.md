@@ -6,9 +6,9 @@
 	* [Troubleshooting][LyncConnectorTroubleshooting]
 	* [Common Config Errors][LyncConnectorCommonConfigurationErrors]
 * Flat File Connector
-       * [Setup and Configuration][Flat-File-Connector-Setup-and-Configuration]
-       * [Testing][Flat-File-Connector-Testing]
-       * [Troubleshooting][Flat-File-Connector-Troubleshooting]
+	* [Setup and Configuration][Flat-File-Connector-Setup-and-Configuration]
+	* [Testing][Flat-File-Connector-Testing]
+	* [Troubleshooting][Flat-File-Connector-Troubleshooting]
 * SharePoint Site, User and Group Management Connector
 * Home Drive Provisioning
 * Oracle Identity Management Connector
