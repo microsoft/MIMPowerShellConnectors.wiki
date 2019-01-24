@@ -5,6 +5,8 @@
 	* [Setup and Configuration][LyncConnectorConfiguration]
 	* [Troubleshooting][LyncConnectorTroubleshooting]
 	* [Common Config Errors][LyncConnectorCommonConfigurationErrors]
+* [Exchange Connector][ExchangeConnector]
+	* [Setup and Configuration][ExchangeConnectorConfiguration]
 * Flat File Connector
 	* [Setup and Configuration][Flat-File-Connector-Setup-and-Configuration]
 	* [Testing][Flat-File-Connector-Testing]
@@ -19,6 +21,8 @@
 [LyncConnectorConfiguration]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Lync-Connector-Configuration
 [LyncConnectorTroubleshooting]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Lync-Connector-Troubleshooting
 [LyncConnectorCommonConfigurationErrors]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Lync-Connector-Common-Config-Errors
+[ExchangeConnector]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Exchange-Connector
+[ExchangeConnectorConfiguration]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Exchange-Connector-Setup-and-Configuration
 [Flat-File-Connector-Setup-and-Configuration]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Flat-File-Connector-Setup-and-Configuration
 [Flat-File-Connector-Testing]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Flat-File-Connector-Testing
 [Flat-File-Connector-Troubleshooting]: https://github.com/Microsoft/MIMPowerShellConnectors/wiki/Flat-File-Connector-Troubleshooting
