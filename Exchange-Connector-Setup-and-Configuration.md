@@ -13,16 +13,16 @@ To create the connector described in this section, configure the tabs in the Man
 | Signed Scripts Only | Unchecked |
 | Common Module Script Name (with extension) | xADSyncPSConnectorModule.psm1 |
 | Common Module Script | Paste  [AD Sync PS Connector Module code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/ExchangeConnector/xADSyncPSConnectorModule.psm1) as value
-| Validation Script | <blank>
+| Validation Script | <blank\>
 | Schema Script | Paste  [GetSchema code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/ExchangeConnector/GetSchema.ps1) as value |
 | Additional Config Parameter Names | ForestFQDN,ExchConnectionUri |
-| Additional Encrypted Config Parameter Names | <blank> |
+| Additional Encrypted Config Parameter Names | <blank\> |
 
 ## Capabilities
 | Parameter     | Value       |
 | ------------- |-------------|
 | Distinguished Name Style | Ldap |
-| Export Type | AttributeUpdate |
+| Export Type | ObjectReplace |
 | Data Normalization | None |
 | Object Confirmation | Normal |
 | Use DN as Anchor | Unchecked |
@@ -37,7 +37,7 @@ To create the connector described in this section, configure the tabs in the Man
 | Enable Object Rename | Unchecked |
 | Delete-Add As Replace | Unhecked |
 | Enable Password Operations | Unchecked |
-| Enable Export Password in First Pass | Checked |
+| Enable Export Password in First Pass | Unchecked |
 
 ## Global Parameters
 | Parameter     | Value       |
@@ -46,13 +46,13 @@ To create the connector described in this section, configure the tabs in the Man
 | Hierarchy Script | Paste [Hierarchy code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/ExchangeConnector/GetHierarchy.ps1) as value |
 | Begin Import Script | Paste [Begin import code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/ExchangeConnector/BeginImport.ps1) as value |
 | Import Script | Paste [ImportData code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/ExchangeConnector/ImportData.ps1) as value |
-| End Import Script | <blank> |
-| Begin Export Script | <blank> |
+| End Import Script | <blank\> |
+| Begin Export Script | <blank\> |
 | Export Script | Paste [ExportData code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/ExchangeConnector/ExportData.ps1) as value |
-| End Export Script | <blank> |
-| Begin Password Script | <blank> |
-| Password Extension Script | <blank> |
-| End Password Script | <blank> |
+| End Export Script | <blank\> |
+| Begin Password Script | <blank\> |
+| Password Extension Script | <blank\> |
+| End Password Script | <blank\> |
 | ForestFQDN_Global | The full FQDN of the forest where Exchange is located when it is not located in a trusted domain. |
 | ExchangeConnectionUri_Global | The Uri to the PowerShell end-point, for example https://exchserver.contoso.com/powershell |
 
