@@ -36,7 +36,8 @@ The schema for the Exchange PowerShell connector is using one object type named 
 | _isMailboxEnabled | Boolean. Indicates if the user has a mailbox. Import only. |
 | _MailboxType | String. Set this attribute to **Mailbox** or **RemoteMailbox** to provision a mailbox. If created correctly in Exchange, then the confirming import will provide the mailbox type. Remove the value to disable the mailbox. |
 | dn | The AD DistinguishedName attribute. Required on provisioning new objects. |
-| mailNickName | The alias attribute in Exchange, stored as mailNickName in AD. |
+| mailNickName | The alias attribute in Exchange, stored as mailNickName in AD by Exchange. |
+| sAMAccountName | Useful attribute to join on. Import only. |
 
 ## Implementation details
 

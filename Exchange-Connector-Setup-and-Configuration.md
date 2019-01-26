@@ -3,8 +3,8 @@ To create the connector described in this section, configure the tabs in the Man
 ## Connectivity
 | Parameter     | Value       |
 | ------------- |-------------|
-| Server      | Optional: Domain Controller to use |
-| Domain      | The NetBIOS name of the domain the service account is located in |
+| Server | Optional: Domain Controller to use |
+| Domain | The NetBIOS name of the domain the service account is located in |
 | User | The service account for the connector to use |
 | Password | The password of the service account |
 | Impersonate Connector Account | Unchecked |
@@ -66,7 +66,7 @@ Select the **User** Object Type as shown below.
 ![Select Object Types for Exchange PowerShell Connector](images/ExchangeConnector-SelectObject.png)
 
 ## Select Attributes
-Select each of the five attributes (\_isMailboxEnabled, \_MailboxType, dn, objectGUID, sAMAccountName) as shown below.
+Select each of the six attributes (\_isMailboxEnabled, \_MailboxType, dn, mailNickname, objectGUID, sAMAccountName) as shown below.
 
 ![Select Attributes for Exchange PowerShell Connector](images/ExchangeConnector-SelectAttributes.png)
 
