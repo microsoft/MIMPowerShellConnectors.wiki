@@ -23,7 +23,7 @@ In the schema Script below, replace *MAName_SampleInputFile.txt* with the actual
 | Logon Type When Impersonating | None |
 | Signed Scripts Only | Unchecked |
 | Common Module Script Name (with extension) | xADSyncPSConnectorModule.psm1 |
-| Common Module Script | Paste  [AD Sync PS Connector Module code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/Modules/xADSyncPSConnectorModule.psm1) as value |
+| Common Module Script | Paste  [AD Sync PS Connector Module code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/FlatFileConnector/xADSyncPSConnectorModule.psm1) as value |
 | Validation Script | <blank\> |
 | Schema Script | Paste  [GetSchema code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/FlatFileConnector/GetSchema.ps1) as value. Replace MAName in the file with the name of your connector. |
 | Additional Config Parameter Names | FileName,Delimiter,Encoding |
