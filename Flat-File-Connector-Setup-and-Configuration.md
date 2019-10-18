@@ -58,7 +58,7 @@ In the schema Script below, replace *MAName_SampleInputFile.txt* with the actual
 | Begin Import Script | <blank\> |
 | Import Script | Paste [ImportData code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/FlatFileConnector/ImportData.ps1) as value
 | End Import Script | <blank\> |
-| Begin Export Script | <blank\> |
+| Begin Export Script | Paste [Begin export code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/FlatFileConnector/BeginExport.ps1) as value |
 | Export Script | Paste [ExportData code](https://github.com/Microsoft/MIMPowerShellConnectors/blob/master/src/FlatFileConnector/ExportData.ps1) as value |
 | End Export Script | <blank\> |
 | Begin Password Script | <blank\> |
